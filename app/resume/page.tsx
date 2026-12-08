@@ -40,11 +40,11 @@ export default function ResumePage() {
             <div className="space-y-1.5 text-xs font-bold text-[#111111] sm:text-right">
               <div className="inline-flex items-center gap-1.5 sm:justify-end">
                 <MapPin className="h-3.5 w-3.5 text-[#E64937]" aria-hidden="true" />
-                Haldia, India
+                Haldia, West Bengal
               </div>
               <div className="flex items-center gap-1.5 sm:justify-end">
                 <Mail className="h-3.5 w-3.5 text-[#156BF5]" aria-hidden="true" />
-                piyush@builds.dev
+                piyush970938@gmail.com
               </div>
             </div>
           </header>
