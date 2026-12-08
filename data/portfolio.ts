@@ -309,26 +309,26 @@ export const CONTACT_NEEDS = [
 export const SOCIAL_LINKS = [
   {
     label: "GitHub",
-    handle: "@piyushkumar",
-    href: "https://github.com",
+    handle: "@piyushkr1155",
+    href: "https://github.com/piyushkr1155",
     key: "github",
   },
   {
     label: "LinkedIn",
-    handle: "in/piyush-kumar",
-    href: "https://linkedin.com",
+    handle: "in/piyushkr1135",
+    href: "https://www.linkedin.com/in/piyushkr1135",
     key: "linkedin",
   },
   {
     label: "X / Twitter",
-    handle: "@piyush_builds",
-    href: "https://x.com",
+    handle: "@piyushkr1155",
+    href: "https://x.com/piyushkr1155",
     key: "twitter",
   },
   {
     label: "Email",
-    handle: "piyush@builds.dev",
-    href: "mailto:piyush@builds.dev",
+    handle: "piyush970938@gmail.com",
+    href: "mailto:piyush970938@gmail.com",
     key: "email",
   },
 ] as const;
